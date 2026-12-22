@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "iStrip BLE einrichten",
+        "description": "Wähle eines der gefundenen Geräte aus.",
+        "data": {
+          "address": "Gerät"
+        }
+      },
+      "bluetooth_confirm": {
+        "title": "Gerät bestätigen",
+        "description": "Bestätige, dass du dieses Bluetooth-Gerät hinzufügen möchtest.",
+        "data": {}
+      }
+    },
+    "abort": {
+      "already_configured": "Das Gerät ist bereits eingerichtet",
+      "no_devices_found": "Keine kompatiblen BLE-Geräte gefunden"
+    },
+    "error": {
+      "no_valid_char_found": "Auf dem Gerät wurde keine beschreibbare BLE-Charakteristik gefunden"
+    }
+  },
+  "entity": {
+    "light": {
+      "istrip_light": {
+        "name": "Licht"
+      }
+    }
+  }
+}
